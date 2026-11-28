@@ -152,7 +152,7 @@
 
   /* Cream CTA band */
   .talkband{background:var(--cream)}
-  .talk-inner{display:flex;align-items:center;gap:26px;flex-wrap:wrap;padding:36px 0}
+  .talk-inner{display:flex;align-items:center;gap:26px;flex-wrap:wrap;padding:36px 22px}
   .talk-icon{width:74px;height:74px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;color:var(--orange);flex:none;box-shadow:var(--shadow)}
   .talk-icon svg{width:34px;height:34px}
   .talk-text h2{font-size:1.5rem;font-weight:600;margin-bottom:6px}
@@ -249,7 +249,7 @@
   .foot .cline a{color:rgba(255,255,255,.75)}
   .foot .cline a:hover{color:var(--orange)}
   .footbar{background:var(--orange);margin-top:46px;color:#fff}
-  .footbar .in{display:flex;justify-content:space-between;align-items:center;padding:13px 0;font-size:.82rem;flex-wrap:wrap;gap:8px}
+  .footbar .in{display:flex;justify-content:space-between;align-items:center;padding:13px 22px;font-size:.82rem;flex-wrap:wrap;gap:8px}
   .footbar a{color:#fff}
   .footbar a:hover{text-decoration:underline}
 
@@ -260,6 +260,10 @@
     .navlinks a{width:100%;padding:12px 0;border-bottom:1px solid var(--line)}
     .burger{display:block}
   }
+  .hero-copy .underline{margin-left:0}
+  .hero-photo img,.svc-photo img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:18px;box-shadow:var(--shadow)}
+  .svc-photo{margin:0}
+  @media(max-width:960px){.hero-photo{order:-1}.hero-copy{text-align:left}}
   /* Responsive */
   @media(max-width:960px){
     .hero-grid,.split,.contact-grid{grid-template-columns:1fr}
@@ -331,8 +335,8 @@
 </div></header>
 <main>
 <div class="pagehead"><div class="wrap"><div class="crumb"><a href="index.html">Home</a> / <a href="services.html">Our Services</a> / Transport Services</div><h1>Transport Services</h1><p>Safe and reliable transport to appointments, social outings and errands.</p></div></div>
-<div class="section"><div class="wrap"><div class="prose prose-narrow">
-<div class="eyebrow">About this service</div><h2>Transport Services</h2><p>Getting out and about should be easy. We provide safe, friendly transport so you can keep your appointments, run errands and stay part of your community.</p><p style="color:var(--ink);font-weight:600">Perfect for anyone who no longer drives, finds public transport difficult, or would simply feel more comfortable with a helping hand.</p></div></div></div>
+<div class="section"><div class="wrap split"><div class="prose">
+<div class="eyebrow">About this service</div><h2>Transport Services</h2><p>Getting out and about should be easy. We provide safe, friendly transport so you can keep your appointments, run errands and stay part of your community.</p><p style="color:var(--ink);font-weight:600">Perfect for anyone who no longer drives, finds public transport difficult, or would simply feel more comfortable with a helping hand.</p></div><figure class="svc-photo"><img src="img/transport-1200.jpg" srcset="img/transport-700.jpg 700w, img/transport-1200.jpg 1200w" sizes="(max-width:960px) 100vw, 560px" width="1200" height="900" alt="An older man getting into a car" loading="lazy" decoding="async"></figure></div></div>
 <div class="section tint"><div class="wrap"><div class="prose-narrow"><div class="eyebrow left">What's included</div><h2 class="sec-title">How we can help with transport services</h2><div class="underline left"></div>
 <ul class="ticklist" style="columns:2;column-gap:40px"><li>Medical and allied health appointments</li><li>Shopping trips and errands</li><li>Social outings and community activities</li><li>Visits to family and friends</li><li>Door-to-door support, including help in and out of the car</li><li>Friendly company along the way</li></ul></div></div></div>
 <div class="talkband"><div class="wrap talk-inner"><div class="talk-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 8.5 8.5 0 0 1-3.8-.9L3 20l1.3-4.1A8.4 8.4 0 0 1 12 3a8.4 8.4 0 0 1 9 8.5Z"/></svg></div>
@@ -351,7 +355,7 @@
 <div class="cline"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg><a href="mailto:info@naverasupport.com.au">info@naverasupport.com.au</a></div>
 <div class="cline"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><span>Perth and surrounding communities, WA</span></div>
 <div class="cline"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Mon – Fri: 8:00am – 6:00pm</span></div>
-</div></div>
-<div class="footbar"><div class="wrap in"><span>© 2026 Navera. All rights reserved.</span><span></span></div></div></footer>
+</div></div></div>
+<div class="footbar"><div class="wrap in"><span>© 2026 Navera Support. All rights reserved.</span><span></span></div></div></footer>
 <script>var b=document.getElementById('burger');b&&b.addEventListener('click',function(){var n=document.getElementById('navlinks');var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');});</script>
 </body></html>

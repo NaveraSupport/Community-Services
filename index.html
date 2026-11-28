@@ -153,7 +153,7 @@
 
   /* Cream CTA band */
   .talkband{background:var(--cream)}
-  .talk-inner{display:flex;align-items:center;gap:26px;flex-wrap:wrap;padding:36px 0}
+  .talk-inner{display:flex;align-items:center;gap:26px;flex-wrap:wrap;padding:36px 22px}
   .talk-icon{width:74px;height:74px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;color:var(--orange);flex:none;box-shadow:var(--shadow)}
   .talk-icon svg{width:34px;height:34px}
   .talk-text h2{font-size:1.5rem;font-weight:600;margin-bottom:6px}
@@ -250,7 +250,7 @@
   .foot .cline a{color:rgba(255,255,255,.75)}
   .foot .cline a:hover{color:var(--orange)}
   .footbar{background:var(--orange);margin-top:46px;color:#fff}
-  .footbar .in{display:flex;justify-content:space-between;align-items:center;padding:13px 0;font-size:.82rem;flex-wrap:wrap;gap:8px}
+  .footbar .in{display:flex;justify-content:space-between;align-items:center;padding:13px 22px;font-size:.82rem;flex-wrap:wrap;gap:8px}
   .footbar a{color:#fff}
   .footbar a:hover{text-decoration:underline}
 
@@ -261,6 +261,10 @@
     .navlinks a{width:100%;padding:12px 0;border-bottom:1px solid var(--line)}
     .burger{display:block}
   }
+  .hero-copy .underline{margin-left:0}
+  .hero-photo img,.svc-photo img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:18px;box-shadow:var(--shadow)}
+  .svc-photo{margin:0}
+  @media(max-width:960px){.hero-photo{order:-1}.hero-copy{text-align:left}}
   /* Responsive */
   @media(max-width:960px){
     .hero-grid,.split,.contact-grid{grid-template-columns:1fr}
@@ -331,7 +335,7 @@
 <button class="burger" id="burger" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
 </div></header>
 <main>
-<div class="hero"><div class="wrap hero-center">
+<div class="hero"><div class="wrap hero-grid"><div class="hero-copy">
 <div class="eyebrow">In-home &amp; community support in Perth</div>
 <h1>Support that makes everyday life easier</h1><div class="underline"></div>
 <p class="sub">Navera provides caring, reliable and flexible support services to help you and your family live well at home and stay connected in the community across Perth and surrounding areas.</p>
@@ -343,7 +347,7 @@
 <div class="item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/></svg>Reliable and Trustworthy</div>
 <div class="bar"></div>
 <div class="item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8Z"/></svg>Person-centred Support</div>
-</div></div></div>
+</div></div><div class="hero-photo"><img src="img/home-couple-1200.jpg" srcset="img/home-couple-700.jpg 700w, img/home-couple-1200.jpg 1200w" sizes="(max-width:960px) 100vw, 560px" width="1200" height="900" alt="A smiling older couple sitting together on a sofa at home" fetchpriority="high" decoding="async"></div></div></div>
 <div class="section"><div class="wrap center"><div class="eyebrow">Our Services</div><h2 class="sec-title">How we can support you</h2><div class="underline"></div>
 <div class="cards"><a class="card" href="domestic-assistance.html"><div class="cico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11.5 12 4l9 7.5"/><path d="M5 10v9a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-9"/><path d="M12 15.5c-1.6-1.4-3-2.2-3-3.6a1.6 1.6 0 0 1 3-.6 1.6 1.6 0 0 1 3 .6c0 1.4-1.4 2.2-3 3.6Z" fill="#F26A1F" stroke="#F26A1F"/></svg></div><h3>Domestic Assistance</h3><div class="dash"></div><p>Cleaning, laundry, meal preparation and other daily home tasks.</p><span class="more">Learn more &rarr;</span></a><a class="card" href="transport-services.html"><div class="cico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13 6.5 8A2 2 0 0 1 8.4 6.5h7.2A2 2 0 0 1 17.5 8L19 13"/><path d="M4 13h16a1 1 0 0 1 1 1v3a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-3a1 1 0 0 1 1-1Z"/><circle cx="7.5" cy="15.5" r="1.2" fill="#F26A1F" stroke="#F26A1F"/><circle cx="16.5" cy="15.5" r="1.2" fill="#F26A1F" stroke="#F26A1F"/></svg></div><h3>Transport Services</h3><div class="dash"></div><p>Safe and reliable transport to appointments, social outings and errands.</p><span class="more">Learn more &rarr;</span></a><a class="card" href="personal-care.html"><div class="cico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="7" r="3"/><path d="M4 20a6 6 0 0 1 12 0"/><path d="M18 7c1.5 0 2.5 1.2 2.5 2.6 0 1.6-2.5 3.4-2.5 3.4s-2.5-1.8-2.5-3.4C15.5 8.2 16.5 7 18 7Z" fill="#F26A1F" stroke="#F26A1F"/></svg></div><h3>Personal Care</h3><div class="dash"></div><p>Respectful support with showering, dressing, grooming and personal hygiene.</p><span class="more">Learn more &rarr;</span></a><a class="card" href="companionship-social-support.html"><div class="cico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="8" r="2.6"/><circle cx="16" cy="8" r="2.6"/><path d="M3 19a5 5 0 0 1 10 0"/><path d="M13 19a5 5 0 0 1 8-4" stroke="#F26A1F"/></svg></div><h3>Companionship & Social Support</h3><div class="dash"></div><p>Friendly companionship and support to stay connected and active.</p><span class="more">Learn more &rarr;</span></a></div><div style="margin-top:34px"><a class="btn btn-outline" href="services.html">View all services</a></div></div></div>
 <div class="whyband"><div class="wrap center"><div class="eyebrow">Why choose Navera</div><h2 class="sec-title" style="color:#fff">Trusted. Local. Caring.</h2><div class="underline"></div><div class="why-grid"><div class="why-item"><div class="wico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.3"/><path d="M2 20a7 7 0 0 1 14 0"/><path d="M15 20a5 5 0 0 1 7-4"/></svg></div><h4>Local &amp; Community Focused</h4><p>We are local and committed to supporting our community with care and respect.</p></div><div class="why-item"><div class="wico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></svg></div><h4>Safe &amp; Reliable</h4><p>We follow high standards of safety, privacy and professional conduct.</p></div><div class="why-item"><div class="wico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M6 21v-1a6 6 0 0 1 6-6c1 0 2 .2 2.8.6"/><path d="M19 13.5c1 0 1.7.8 1.7 1.7 0 1.1-1.7 2.3-1.7 2.3s-1.7-1.2-1.7-2.3c0-.9.7-1.7 1.7-1.7Z"/></svg></div><h4>Person-centred Approach</h4><p>We listen, understand and provide support tailored to your needs.</p></div><div class="why-item"><div class="wico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/><path d="m9 15 2 2 4-4"/></svg></div><h4>Flexible Support</h4><p>Services that adapt to your lifestyle, goals and changing needs.</p></div><div class="why-item"><div class="wico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8Z"/></svg></div><h4>Care You Can Count On</h4><p>We genuinely care about your wellbeing and peace of mind.</p></div></div></div></div>
@@ -363,7 +367,7 @@
 <div class="cline"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg><a href="mailto:info@naverasupport.com.au">info@naverasupport.com.au</a></div>
 <div class="cline"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><span>Perth and surrounding communities, WA</span></div>
 <div class="cline"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Mon – Fri: 8:00am – 6:00pm</span></div>
-</div></div>
-<div class="footbar"><div class="wrap in"><span>© 2026 Navera. All rights reserved.</span><span></span></div></div></footer>
+</div></div></div>
+<div class="footbar"><div class="wrap in"><span>© 2026 Navera Support. All rights reserved.</span><span></span></div></div></footer>
 <script>var b=document.getElementById('burger');b&&b.addEventListener('click',function(){var n=document.getElementById('navlinks');var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');});</script>
 </body></html>
