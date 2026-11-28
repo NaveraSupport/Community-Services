@@ -253,6 +253,13 @@
   .footbar a{color:#fff}
   .footbar a:hover{text-decoration:underline}
 
+  .navlinks a,.nav .callbtn{white-space:nowrap}
+  @media(max-width:940px){
+    .navlinks{display:none;position:absolute;top:76px;left:0;right:0;background:#fff;flex-direction:column;align-items:flex-start;gap:0;padding:8px 22px 18px;border-bottom:1px solid var(--line);box-shadow:var(--shadow)}
+    .navlinks.open{display:flex}
+    .navlinks a{width:100%;padding:12px 0;border-bottom:1px solid var(--line)}
+    .burger{display:block}
+  }
   /* Responsive */
   @media(max-width:960px){
     .hero-grid,.split,.contact-grid{grid-template-columns:1fr}
@@ -323,7 +330,7 @@
 <button class="burger" id="burger" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
 </div></header>
 <main>
-<div class="pagehead"><div class="wrap"><div class="crumb"><a href="index.html">Home</a> / Our Services</div><h1>Our services</h1><p>Flexible in-home and community support in Perth, tailored to your needs and delivered by a team you can trust.</p></div></div>
+<div class="pagehead"><div class="wrap"><div class="crumb"><a href="index.html">Home</a> / Our Services</div><h1>Our services</h1><p>Flexible in-home and community support in Perth, tailored to your needs and delivered by a team you can trust. We support NDIS participants who self-manage or use a plan manager, and private clients.</p></div></div>
 <div class="section"><div class="wrap"><div class="cards"><a class="card" href="domestic-assistance.html"><div class="cico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11.5 12 4l9 7.5"/><path d="M5 10v9a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-9"/><path d="M12 15.5c-1.6-1.4-3-2.2-3-3.6a1.6 1.6 0 0 1 3-.6 1.6 1.6 0 0 1 3 .6c0 1.4-1.4 2.2-3 3.6Z" fill="#F26A1F" stroke="#F26A1F"/></svg></div><h3>Domestic Assistance</h3><div class="dash"></div><p>Cleaning, laundry, meal preparation and other daily home tasks.</p><span class="more">Learn more &rarr;</span></a><a class="card" href="transport-services.html"><div class="cico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13 6.5 8A2 2 0 0 1 8.4 6.5h7.2A2 2 0 0 1 17.5 8L19 13"/><path d="M4 13h16a1 1 0 0 1 1 1v3a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-3a1 1 0 0 1 1-1Z"/><circle cx="7.5" cy="15.5" r="1.2" fill="#F26A1F" stroke="#F26A1F"/><circle cx="16.5" cy="15.5" r="1.2" fill="#F26A1F" stroke="#F26A1F"/></svg></div><h3>Transport Services</h3><div class="dash"></div><p>Safe and reliable transport to appointments, social outings and errands.</p><span class="more">Learn more &rarr;</span></a><a class="card" href="personal-care.html"><div class="cico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="7" r="3"/><path d="M4 20a6 6 0 0 1 12 0"/><path d="M18 7c1.5 0 2.5 1.2 2.5 2.6 0 1.6-2.5 3.4-2.5 3.4s-2.5-1.8-2.5-3.4C15.5 8.2 16.5 7 18 7Z" fill="#F26A1F" stroke="#F26A1F"/></svg></div><h3>Personal Care</h3><div class="dash"></div><p>Respectful support with showering, dressing, grooming and personal hygiene.</p><span class="more">Learn more &rarr;</span></a><a class="card" href="companionship-social-support.html"><div class="cico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="8" r="2.6"/><circle cx="16" cy="8" r="2.6"/><path d="M3 19a5 5 0 0 1 10 0"/><path d="M13 19a5 5 0 0 1 8-4" stroke="#F26A1F"/></svg></div><h3>Companionship & Social Support</h3><div class="dash"></div><p>Friendly companionship and support to stay connected and active.</p><span class="more">Learn more &rarr;</span></a></div></div></div>
 <div class="talkband"><div class="wrap talk-inner"><div class="talk-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 8.5 8.5 0 0 1-3.8-.9L3 20l1.3-4.1A8.4 8.4 0 0 1 12 3a8.4 8.4 0 0 1 9 8.5Z"/></svg></div>
 <div class="talk-text"><h2>Not sure what you need?</h2><p>Give us a call and we'll help you work out the right support.</p></div>

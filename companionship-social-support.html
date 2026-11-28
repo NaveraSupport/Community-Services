@@ -253,6 +253,13 @@
   .footbar a{color:#fff}
   .footbar a:hover{text-decoration:underline}
 
+  .navlinks a,.nav .callbtn{white-space:nowrap}
+  @media(max-width:940px){
+    .navlinks{display:none;position:absolute;top:76px;left:0;right:0;background:#fff;flex-direction:column;align-items:flex-start;gap:0;padding:8px 22px 18px;border-bottom:1px solid var(--line);box-shadow:var(--shadow)}
+    .navlinks.open{display:flex}
+    .navlinks a{width:100%;padding:12px 0;border-bottom:1px solid var(--line)}
+    .burger{display:block}
+  }
   /* Responsive */
   @media(max-width:960px){
     .hero-grid,.split,.contact-grid{grid-template-columns:1fr}
