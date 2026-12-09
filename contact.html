@@ -218,16 +218,7 @@
   .form{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:30px}
   .form h3{font-size:1.25rem;font-weight:600;margin-bottom:6px}
   .form .fnote{color:var(--muted);font-size:.9rem;margin-bottom:22px}
-  .field{margin-bottom:16px}
-  .field label{display:block;font-size:.85rem;font-weight:600;color:var(--navy);margin-bottom:6px}
-  .field input,.field select,.field textarea{
-    width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:8px;
-    font-family:inherit;font-size:.95rem;color:var(--ink);background:#fff;
-  }
-  .field textarea{min-height:120px;resize:vertical}
-  .field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--orange);box-shadow:0 0 0 3px rgba(242,106,31,.15)}
-  .frow{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-  .formmsg{margin-top:14px;font-size:.9rem;color:var(--navy);display:none}
+  .msform{display:block;width:100%;height:1250px;border:0;border-radius:8px;background:#fff}
 
   /* Footer */
   footer.site{background:var(--navy);color:rgba(255,255,255,.78);padding:56px 0 0}
@@ -291,7 +282,7 @@
     .valuegrid{grid-template-columns:1fr}
     .steps{grid-template-columns:1fr}
     .foot-grid{grid-template-columns:1fr}
-    .frow{grid-template-columns:1fr}
+    .msform{height:1500px}
     .talk-cta{margin-left:0;width:100%}
     .hero h1{font-size:2.05rem}
     .sec-title{font-size:1.6rem}
@@ -340,17 +331,11 @@
 <div class="crow"><div class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></div><div><h4>Email</h4><p><a href="mailto:info@naverasupport.com.au">info@naverasupport.com.au</a></p></div></div>
 <div class="crow"><div class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></div><div><h4>Service area</h4><p>Perth and surrounding communities, Western Australia</p></div></div>
 <div class="crow"><div class="ci"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><div><h4>Hours</h4><p>Monday – Friday, 7:00am – 5:00pm</p></div></div></div>
-<form class="form" id="enquiry" action="https://formspree.io/f/xwlkqloo" method="POST">
-<h3>Send us an enquiry</h3><p class="fnote">Fill in the form and we'll get back to you as soon as we can.</p>
-<div class="frow"><div class="field"><label for="f-name">Your name</label><input id="f-name" name="name" type="text" placeholder="Full name" required></div><div class="field"><label for="f-phone">Phone</label><input id="f-phone" name="phone" type="tel" placeholder="Your phone number"></div></div>
-<div class="field"><label for="f-email">Email</label><input id="f-email" name="email" type="email" placeholder="you@example.com" required></div>
-<div class="field"><label for="f-service">Service you're interested in</label><select id="f-service" name="service"><option value="">Please select…</option><option>Domestic Assistance</option><option>Personal Care</option><option>Companionship &amp; Social Support</option><option>Not sure yet</option></select></div>
-<div class="field"><label for="f-msg">How can we help?</label><textarea id="f-msg" name="message" placeholder="Tell us a little about what you're looking for…" required></textarea></div>
-<input type="hidden" name="_subject" value="New enquiry from the Navera website">
-<input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
-<button class="btn btn-orange" type="submit" id="sendBtn"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>Send enquiry</button>
-<p class="formmsg" id="formmsg"></p>
-<p class="fnote" style="margin-top:14px">We only use your details to respond to your enquiry. A copy of our privacy policy is available on request.</p></form></div></div>
+<div class="form" id="enquiry">
+<h3>Send us an enquiry</h3><p class="fnote">Fill in the form and we'll get back to you as soon as we can. Prefer to talk? Call <a href="tel:0481522821">0481 522 821</a>.</p>
+<iframe class="msform" src="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=vnVVWuDTrEGhUyaD9WMPj3R-ndOe8wJAjXfUEyIfIglUQkhPOFIyOFBPQ0VOOTgzRzdUWkVSUzVSNC4u&embed=true" title="Navera enquiry form" loading="lazy" allowfullscreen></iframe>
+<p class="fnote" style="margin-top:14px">Trouble seeing the form? <a href="https://forms.cloud.microsoft/r/1RhiWQyks0" target="_blank" rel="noopener">Open it in a new window</a>.</p>
+<p class="fnote" style="margin:0">We only use your details to respond to your enquiry. A copy of our privacy policy is available on request.</p></div></div></div>
 </main>
 <footer class="site"><div class="wrap foot"><div class="foot-grid">
 <div><a class="logo" href="/"><svg class="mark" viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M14 8c4 0 7 3 7 7s-3 7-7 7-7-3-7-7 3-7 7-7Z" fill="#ffffff"/><path d="M24 6c2.5 0 4.5 2 4.5 4.5S26.5 15 24 15s-4.5-2-4.5-4.5S21.5 6 24 6Z" fill="#ffffff"/><path d="M8 40c0-9 7.2-16 16-16s16 7 16 16c0 1.1-.9 2-2 2H10c-1.1 0-2-.9-2-2Z" fill="#F26A1F"/><path d="M24 38c-.5 0-1-.2-1.4-.6l-4-4c-1.3-1.3-1.3-3.3 0-4.5 1.2-1.2 3-1.2 4.3-.1l1.1 1 1.1-1c1.3-1.1 3.1-1.1 4.3.1 1.3 1.2 1.3 3.2 0 4.5l-4 4c-.4.4-.9.6-1.4.6Z" fill="#0A2F66"/></svg><div><div class="brand-word">NAVERA</div><div class="tag">Care • Support • Community</div></div></a>
@@ -364,13 +349,4 @@
 <div class="cline"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Mon – Fri: 7:00am – 5:00pm</span></div>
 </div></div></div>
 <div class="footbar"><div class="wrap in"><span>© 2026 Navera Support Pty Ltd. All rights reserved.</span><span>ABN 61 704 557 997</span></div></div></footer>
-<script>var b=document.getElementById('burger');b&&b.addEventListener('click',function(){var n=document.getElementById('navlinks');var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');});</script><script>
-(function(){var f=document.getElementById('enquiry'),m=document.getElementById('formmsg');if(!f)return;
-f.addEventListener('submit',function(e){e.preventDefault();
-m.style.display='block';m.style.color='var(--muted)';m.textContent='Sending\u2026';
-fetch(f.action,{method:'POST',body:new FormData(f),headers:{'Accept':'application/json'}})
-.then(function(r){if(r.ok){f.reset();m.style.color='var(--navy)';m.textContent='Thank you \u2014 your enquiry has been sent. We\'ll be in touch soon.';}
-else{r.json().then(function(d){m.style.color='#c0392b';m.textContent=(d&&d.errors)?d.errors.map(function(x){return x.message}).join(', '):'Sorry, something went wrong. Please call us on 0481 522 821.';}).catch(function(){m.style.color='#c0392b';m.textContent='Sorry, something went wrong. Please call us on 0481 522 821.';});}})
-.catch(function(){m.style.color='#c0392b';m.textContent='Sorry, something went wrong. Please call us on 0481 522 821.';});});})();
-</script>
-</body></html>
+<script>var b=document.getElementById('burger');b&&b.addEventListener('click',function(){var n=document.getElementById('navlinks');var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');});</script></body></html>
