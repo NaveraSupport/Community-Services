@@ -9,7 +9,7 @@
 <meta property="og:url" content="https://naverasupport.com.au/contact"><meta property="og:image" content="https://naverasupport.com.au/img/navera-share-1200x630.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Navera: in-home care and support in Perth">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Open+Sans:wght@400;600;700&family=Source+Serif+4:wght@600;700&display=swap" rel="stylesheet">
 <style>
   :root{
     --navy:#0A2F66;
@@ -315,6 +315,27 @@
   .article .backlink{display:inline-block;margin-bottom:10px;color:var(--orange);font-weight:600;font-family:"Poppins"}
   .disclaimer{margin-top:30px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem;font-style:italic}
   @media(max-width:640px){.bloglist{grid-template-columns:1fr}}
+  /* Refined look (December 2026): deeper orange that passes contrast checks, used mainly for buttons; calmer headings */
+  :root{--orange:#C9500A;--orange-dark:#A6420A;--orange-bright:#F26A1F;--cream:#F6F1EB}
+  .eyebrow,.postcard .pdate{color:var(--muted)}
+  .whyband .eyebrow{color:#C9D6EA}
+  .underline,.whyband .underline,.card .dash{background:transparent;height:0}
+  .hero h1,.pagehead h1{font-weight:600;letter-spacing:-.01em}
+  .card .more,.postcard .more,.article .backlink{color:var(--navy)}
+  .whyband .wico,.foot .tag,.foot .cline svg{color:var(--orange-bright)}
+  .footbar{background:#072550;border-top:1px solid rgba(255,255,255,.12)}
+  /* Refined look, step 2: classic serif headings, less rounding, left-aligned cards */
+  :root{--radius:6px}
+  h1,h2,h3,h4{font-family:"Source Serif 4",Georgia,serif;letter-spacing:0}
+  .brand-word{font-family:"Poppins",sans-serif}
+  .foot h4,.eyebrow,.btn,.navlinks a,.card .more,.postcard .more,.postcard .pdate,.article .backlink,.step .num{font-family:"Open Sans",sans-serif}
+  .hero h1{font-size:3.1rem;font-weight:600;line-height:1.12}
+  .btn{border-radius:4px}
+  .card{text-align:left;padding:28px 26px}
+  .card:hover,.postcard:hover{transform:none}
+  .card .cico{width:auto;height:auto;border:0;background:transparent;border-radius:0;margin:0 0 14px;justify-content:flex-start}
+  .hero-photo img,.svc-photo img{border-radius:6px}
+  .pagehead::after{display:none}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LocalBusiness", "name": "Navera", "image": "https://naverasupport.com.au/navera-logo-colour.png", "url": "https://naverasupport.com.au/", "telephone": "+61481522821", "email": "info@naverasupport.com.au", "description": "Navera provides caring, reliable in-home and community support services \u2014 domestic assistance, personal care and companionship \u2014 across Perth and surrounding communities in Western Australia.", "areaServed": {"@type": "Place", "name": "Perth and surrounding communities, Western Australia"}, "address": {"@type": "PostalAddress", "addressLocality": "Perth", "addressRegion": "WA", "addressCountry": "AU"}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "07:00", "closes": "17:00"}], "slogan": "Care. Support. Community."}</script>
 </head><body>
