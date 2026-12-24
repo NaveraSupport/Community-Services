@@ -36,6 +36,8 @@ header .btn{min-height:44px}
 /* page parts */
 .pagehead{background:var(--off);padding:52px 0}
 .pagehead p{margin:12px 0 0;font-size:17px}
+.pagehead:not(.pic) .wrap{position:relative}.pagehead:not(.pic) .wrap>*{padding-right:270px}
+.pagehead:not(.pic) .wrap::after{content:"";position:absolute;right:24px;bottom:-52px;width:230px;height:115px;border-radius:115px 115px 0 0;background:var(--orange)}
 .pagehead .backlink{display:inline-block;margin-bottom:12px;font-size:15px}
 .pic .wrap{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:56px;align-items:end}
 .pic{padding-bottom:0}.pic .wrap>div:first-child{align-self:center;padding-bottom:52px}
@@ -77,7 +79,7 @@ header .btn{min-height:44px}
 .valuegrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}.value{border-top:2px solid var(--orange)}.value h3{margin-top:14px}
 .plans{margin:22px 0;max-width:760px}.plans div{display:grid;grid-template-columns:150px minmax(0,1fr);gap:20px;padding:14px 0;border-top:1px solid var(--line)}
 .plans dt{font-weight:600;color:var(--navy)}.plans dd{margin:0}
-.msform{display:block;width:100%;height:1250px;border:0;margin:20px 0}
+.msform{display:block;width:100%;height:1500px;border:0;margin:20px 0}
 .refer-row{display:flex;flex-wrap:wrap;gap:32px;align-items:center}.refer-row>div{flex:1 1 320px}.qr{margin:0;font-size:14px}.qr img{margin-bottom:6px}
 
 /* blog and articles */
@@ -90,9 +92,9 @@ header .btn{min-height:44px}
 .er-ico svg{width:48px;height:48px;fill:none;stroke:var(--navy);stroke-width:1.6}.er-text h2:first-child{margin-top:0}
 
 /* footer */
-footer{background:var(--deep);color:#d3e0f6;padding:32px 0;font-size:14px}
-footer .wrap{display:flex;flex-wrap:wrap;gap:18px 48px;justify-content:space-between}
-footer a{color:#fff;display:inline-block;padding:4px 0;margin-right:22px}footer p{margin:0 0 4px}footer strong{color:#fff}
+footer{background:var(--deep);color:#d3e0f6;padding:30px 0;font-size:14px;line-height:1.6}
+footer .wrap{display:grid;grid-template-columns:1.7fr 1fr 1fr;gap:20px 48px}
+footer strong{color:#fff}footer p{margin:4px 0 0}footer a{display:block;width:fit-content;color:#fff;padding:2px 0}
 
 @media(max-width:1080px){
 #menu{display:block}header .in{gap:12px}
@@ -103,6 +105,8 @@ header summary{justify-content:space-between}header details>div{position:static;
 h1,.hero h1{font-size:29px}h2{font-size:22px}.section{padding:40px 0}.pagehead{padding:36px 0}.pagehead p,.hero p{font-size:16px}.wrap{padding:0 20px}
 .hero{padding-top:36px}.hero .wrap,.pic .wrap,.paths,.trio,.qa,.valuegrid,.ticklist,.postcard{grid-template-columns:minmax(0,1fr)}
 .hero .wrap,.pic .wrap{gap:28px}.hero .wrap>div:first-child,.pic .wrap>div:first-child{padding-bottom:0}.pic{padding-bottom:0}.arch,.hero .arch{width:min(100%,300px);margin:auto}
+.pagehead:not(.pic){padding-bottom:88px}.pagehead:not(.pic) .wrap>*{padding-right:0}.pagehead:not(.pic) .wrap::after{right:20px;bottom:-88px;width:124px;height:62px}
+footer .wrap{grid-template-columns:max-content minmax(0,1fr);gap:18px 24px}footer .wrap>div:first-child{grid-column:1/-1}footer a{padding:5px 0}
 .paths{gap:12px}.paths a{padding:20px}.plans div{grid-template-columns:minmax(0,1fr);gap:2px}.pdate,.postcard p{grid-row:auto;grid-column:auto}
-.er-row{grid-template-columns:40px minmax(0,1fr);gap:14px}.er-ico svg{width:38px;height:38px}.msform{height:1500px}}
+.er-row{grid-template-columns:40px minmax(0,1fr);gap:14px}.er-ico svg{width:38px;height:38px}}
 @media(max-width:480px){header .long{display:none}header .short{display:inline}.logo{font-size:19px}.logo svg{width:36px}header .btn{padding:0 16px}#menu{padding:0 14px}}
