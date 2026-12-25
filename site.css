@@ -63,8 +63,11 @@ header .btn{min-height:44px}
 .trio a{color:var(--text);text-decoration:none}.trio img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:12px}
 .trio h2,.trio h3{font-size:18px;margin:16px 0 4px}.trio a:hover h2,.trio a:hover h3{color:var(--btn);text-decoration:underline;text-underline-offset:3px}
 
+.hero .area{margin:0 0 10px;font-size:15px;font-weight:600;color:var(--btn)}.hero .note{margin-top:14px;font-size:15px}
+.paths .go{display:inline-block;margin-top:12px;color:var(--btn);font-size:15px;font-weight:600}.paths .go::after{content:" \2192"}.paths a:hover .go{text-decoration:underline;text-underline-offset:3px}
+
 /* closing line */
-.ask .wrap{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;justify-content:space-between}.ask h2{margin:0;font-size:21px}
+.ask .wrap{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;justify-content:space-between}.ask h2{margin:0;font-size:21px}.ask .btns{margin:0}
 .ask{padding:36px 0}
 
 /* how it works */
