@@ -1,4 +1,4 @@
-:root{color-scheme:light;--navy:#123568;--deep:#0d2850;--orange:#d36a21;--btn:#b9560f;--text:#303b49;--off:#f5f7fa;--line:#dde4ed}
+:root{color-scheme:light;--navy:#123568;--deep:#0d2850;--orange:#d36a21;--btn:#b3530e;--text:#303b49;--off:#f5f7fa;--line:#dde4ed}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:88px}
 body{margin:0;background:#fff;color:var(--text);font:16px/1.65 Inter,system-ui,sans-serif}
@@ -61,7 +61,7 @@ header .btn{min-height:44px}
 .paths h2{font-size:20px;margin-bottom:6px}
 .trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
 .trio a{color:var(--text);text-decoration:none}.trio img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:12px}
-.trio h3{margin:16px 0 4px}.trio a:hover h3{color:var(--btn);text-decoration:underline;text-underline-offset:3px}
+.trio h2,.trio h3{font-size:18px;margin:16px 0 4px}.trio a:hover h2,.trio a:hover h3{color:var(--btn);text-decoration:underline;text-underline-offset:3px}
 
 /* closing line */
 .ask .wrap{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;justify-content:space-between}.ask h2{margin:0;font-size:21px}
@@ -72,7 +72,7 @@ header .btn{min-height:44px}
 .steps li{position:relative;counter-increment:s;margin:0;padding:0 0 28px 58px;max-width:none}
 .steps li::before{content:counter(s);position:absolute;left:0;top:0;width:36px;height:36px;border:1px solid var(--orange);border-radius:50%;display:grid;place-items:center;color:var(--btn);font:600 16px Lora,serif}
 .steps li:not(:last-child)::after{content:"";position:absolute;left:18px;top:44px;bottom:8px;width:1px;background:var(--line)}
-.steps li:last-child{padding-bottom:0}.steps h3{margin:5px 0 4px}
+.steps li:last-child{padding-bottom:0}.steps h2{font-size:18px;margin:5px 0 4px}
 .qa{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 48px}.qa h3{margin-top:0}
 
 /* about, NDIS, contact, referrals */
